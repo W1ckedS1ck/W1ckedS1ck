@@ -118,6 +118,8 @@ Pulled from the DreamSeed repository and its Actions on a schedule — not copy-
 
 <sub>RTO is measured by the drill itself, not estimated: `RESTORE_ALL.sh --auto-latest` → schema, data, files, then service checks.</sub>
 
+<sub>Last rehearsal on a provider this repo had never run on (2026-12-02): a production backup restored on GCP — 127 tables, site and manager verified in the same run.</sub>
+
 ## 📚 Docs worth reading
 
 These are the parts of the repo I would actually hand to a new engineer.
@@ -148,6 +150,13 @@ These are the parts of the repo I would actually hand to a new engineer.
 - [Prerequisites](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/prerequisites.md) — fresh machine → first deploy
 
 </details>
+
+## 🧭 How I work
+
+- **Decisions are written down before code.** Nine ADRs carry the context, the choice and what it costs — including the ones that say "we are not doing this", like the third provider that stays a rehearsal target instead of becoming a second dev.
+- **Claims are checks, not adjectives.** Eleven required checks on every PR, and the DR drill publishes its own RTO instead of quoting a number in a slide.
+- **Fail closed where data is involved.** A restore refuses to start on a partial backup, a deploy aborts when a check cannot run, and anything irreversible needs a typed confirmation.
+- **Cost is a design input.** The third provider has a free-tier preset (e2-micro, no public IPv4, 30 GB) — the cheap path was designed up front, not discovered on an invoice.
 
 ## 🧰 Toolchain
 
