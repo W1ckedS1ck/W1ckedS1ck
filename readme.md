@@ -49,7 +49,7 @@ One codebase, any cloud: **[prod on Hetzner](https://dreamseed.online)**, **dev 
 - Cloudflare-only ingress, Nginx + PHP-FPM 8.3, MODX, MariaDB, Redis ([ADR-005](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/adr/ADR-005-cloudflare-only-ingress.md))
 - hourly **AES-256** encrypted backups → Google Drive, 5/15/3 version rotation
 - **weekly restore drills** on an ephemeral server, measured **RTO < 5 min**, **RPO ≤ 1 h** ([ADR-006](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/adr/ADR-006-weekly-dr-rehearsal.md))
-- **third-provider rehearsal** — the same playbooks restore a production backup on a GCP box (Ubuntu 26.04, PHP 8.5, MariaDB 11.8); site and manager verified ([ADR-009](https://github.com/W1ckedS1ck/DreamSeed/blob/dev/docs/adr/ADR-009-gcp-out-of-band-probe.md))
+- **third-provider rehearsal** — the same playbooks restore a production backup on a GCP box (Ubuntu 26.04, PHP 8.5, MariaDB 11.8); site and manager verified ([ADR-009](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/adr/ADR-009-gcp-out-of-band-probe.md))
 - 28 Grafana alerts → Telegram, Grafana Cloud probes from 3 continents, Better Stack watchdogs
 
 </td>
@@ -67,7 +67,7 @@ Every number below links to the thing that proves it.
 | Required checks per PR | **11** | [`ci.yml`](https://github.com/W1ckedS1ck/DreamSeed/blob/main/.github/workflows/ci.yml) + `Protect Main` ruleset |
 | Architecture decision records | **<!--n:adrs-->8<!--/n:adrs-->** | [`docs/adr/`](https://github.com/W1ckedS1ck/DreamSeed/tree/main/docs/adr) |
 | Grafana alert rules | **28** | [`docs/architecture.md`](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/architecture.md#alert-rules-grafana--28-rules) |
-| Providers where a restore has been rehearsed | **2** — Hetzner weekly, GCP manual | [ADR-006](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/adr/ADR-006-weekly-dr-rehearsal.md) · [ADR-009](https://github.com/W1ckedS1ck/DreamSeed/blob/dev/docs/adr/ADR-009-gcp-out-of-band-probe.md) |
+| Providers where a restore has been rehearsed | **2** — Hetzner weekly, GCP manual | [ADR-006](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/adr/ADR-006-weekly-dr-rehearsal.md) · [ADR-009](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/adr/ADR-009-gcp-out-of-band-probe.md) |
 | fail2ban jails (edge bans via Cloudflare) | **6** | [`docs/runbook.md`](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/runbook.md) |
 
 ## 🏛 How it fits together
@@ -135,7 +135,7 @@ These are the parts of the repo I would actually hand to a new engineer.
 - [ADR-006](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/adr/ADR-006-weekly-dr-rehearsal.md) — weekly automated DR rehearsal
 - [ADR-007](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/adr/ADR-007-secrets-architecture.md) — secrets architecture
 - [ADR-008](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/adr/ADR-008-prod-migration-aws-to-hetzner.md) — production migration from AWS to Hetzner Cloud
-- [ADR-009](https://github.com/W1ckedS1ck/DreamSeed/blob/dev/docs/adr/ADR-009-gcp-out-of-band-probe.md) — a third provider for out-of-band probing and DR rehearsal
+- [ADR-009](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/adr/ADR-009-gcp-out-of-band-probe.md) — a third provider for out-of-band probing and DR rehearsal
 
 </details>
 
@@ -146,7 +146,7 @@ These are the parts of the repo I would actually hand to a new engineer.
 - [Operations guide](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/operations-guide.md) — deploy flow, alert thresholds, failure handling
 - [Architecture](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/architecture.md) — data flow, network and observability topology
 - [ChatOps](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/chatops.md) — `/deploy <target> -a -p` from Telegram, with the same gates as the UI
-- [GCP sidecar](https://github.com/W1ckedS1ck/DreamSeed/blob/dev/docs/gcp-sidecar.md) — test stand and DR rehearsal target, with what was verified and what is not
+- [GCP sidecar](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/gcp-sidecar.md) — test stand and DR rehearsal target, with what was verified and what is not
 - [Prerequisites](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/prerequisites.md) — fresh machine → first deploy
 
 </details>
