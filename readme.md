@@ -63,9 +63,9 @@ Every number below links to the thing that proves it.
 | What | Value | Where |
 | --- | :---: | --- |
 | Ansible roles / playbooks | **<!--n:roles-->17<!--/n:roles--> / <!--n:playbooks-->9<!--/n:playbooks-->** | [`ansible-roles/`](https://github.com/W1ckedS1ck/DreamSeed/tree/main/ansible-roles) · [`ansible/`](https://github.com/W1ckedS1ck/DreamSeed/tree/main/ansible) |
-| GitHub Actions workflows | **<!--n:workflows-->12<!--/n:workflows-->** | [`.github/workflows/`](https://github.com/W1ckedS1ck/DreamSeed/tree/main/.github/workflows) |
+| GitHub Actions workflows | **<!--n:workflows-->13<!--/n:workflows-->** | [`.github/workflows/`](https://github.com/W1ckedS1ck/DreamSeed/tree/main/.github/workflows) |
 | Required checks per PR | **11** | [`ci.yml`](https://github.com/W1ckedS1ck/DreamSeed/blob/main/.github/workflows/ci.yml) + `Protect Main` ruleset |
-| Architecture decision records | **<!--n:adrs-->8<!--/n:adrs-->** | [`docs/adr/`](https://github.com/W1ckedS1ck/DreamSeed/tree/main/docs/adr) |
+| Architecture decision records | **<!--n:adrs-->9<!--/n:adrs-->** | [`docs/adr/`](https://github.com/W1ckedS1ck/DreamSeed/tree/main/docs/adr) |
 | Grafana alert rules | **28** | [`docs/architecture.md`](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/architecture.md#alert-rules-grafana--28-rules) |
 | Providers where a restore has been rehearsed | **2** — Hetzner weekly, GCP manual | [ADR-006](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/adr/ADR-006-weekly-dr-rehearsal.md) · [ADR-009](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/adr/ADR-009-gcp-out-of-band-probe.md) |
 | fail2ban jails (edge bans via Cloudflare) | **6** | [`docs/runbook.md`](https://github.com/W1ckedS1ck/DreamSeed/blob/main/docs/runbook.md) |
@@ -113,7 +113,7 @@ Pulled from the DreamSeed repository and its Actions on a schedule — not copy-
 | --- | --- | --- |
 | 🧪 DR drill — restore an hourly backup on a fresh server | ✅ success | 30 Nov 2026 · [run](https://github.com/W1ckedS1ck/DreamSeed/actions/runs/46532312169) |
 | 🚀 Production deploy | ✅ success | 12 Nov 2026 · [run](https://github.com/W1ckedS1ck/DreamSeed/actions/runs/43194317233) |
-| ✅ CI on `main` | ✅ success | 29 Nov 2026 · [run](https://github.com/W1ckedS1ck/DreamSeed/actions/runs/46207579010) |
+| ✅ CI on `main` | ✅ success | 03 Dec 2026 · [run](https://github.com/W1ckedS1ck/DreamSeed/actions/runs/47008243712) |
 <!-- AUTO:END -->
 
 <sub>RTO is measured by the drill itself, not estimated: `RESTORE_ALL.sh --auto-latest` → schema, data, files, then service checks.</sub>
@@ -218,4 +218,4 @@ Infrastructure questions, review requests or a repo you want a second pair of ey
 
 </div>
 
-<!-- Last updated: 2026-12-01 23:18:30 UTC -->
+<!-- Last updated: 2026-12-03 04:26:53 UTC -->
