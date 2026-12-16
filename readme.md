@@ -111,7 +111,7 @@ Pulled from the DreamSeed repository and its Actions on a schedule — not copy-
 <!-- AUTO:START -->
 | Signal | Result | Last run |
 | --- | --- | --- |
-| 🧪 DR drill — restore an hourly backup on a fresh server | ✅ success | 07 Dec 2026 · [run](https://github.com/W1ckedS1ck/DreamSeed/actions/runs/47944432045) |
+| 🧪 DR drill — restore an hourly backup on a fresh server | ✅ success | 15 Dec 2026 · [run](https://github.com/W1ckedS1ck/DreamSeed/actions/runs/49485516606) |
 | 🚀 Production deploy | ✅ success | 12 Nov 2026 · [run](https://github.com/W1ckedS1ck/DreamSeed/actions/runs/43194317233) |
 | ✅ CI on `main` | ✅ success | 13 Dec 2026 · [run](https://github.com/W1ckedS1ck/DreamSeed/actions/runs/49114667154) |
 <!-- AUTO:END -->
@@ -218,4 +218,4 @@ Infrastructure questions, review requests or a repo you want a second pair of ey
 
 </div>
 
-<!-- Last updated: 2026-12-13 19:37:08 UTC -->
+<!-- Last updated: 2026-12-16 00:49:45 UTC -->
