@@ -113,7 +113,7 @@ Pulled from the DreamSeed repository and its Actions on a schedule — not copy-
 | --- | --- | --- |
 | 🧪 DR drill — restore an hourly backup on a fresh server | ✅ success | 23 Dec 2026 · [run](https://github.com/W1ckedS1ck/DreamSeed/actions/runs/51352647214) |
 | 🚀 Production deploy | ✅ success | 12 Nov 2026 · [run](https://github.com/W1ckedS1ck/DreamSeed/actions/runs/43194317233) |
-| ✅ CI on `main` | ✅ success | 27 Dec 2026 · [run](https://github.com/W1ckedS1ck/DreamSeed/actions/runs/52059984624) |
+| ✅ CI on `main` | ✅ success | 28 Dec 2026 · [run](https://github.com/W1ckedS1ck/DreamSeed/actions/runs/52273583217) |
 <!-- AUTO:END -->
 
 <sub>RTO is measured by the drill itself, not estimated: `RESTORE_ALL.sh --auto-latest` → schema, data, files, then service checks.</sub>
@@ -218,4 +218,4 @@ Infrastructure questions, review requests or a repo you want a second pair of ey
 
 </div>
 
-<!-- Last updated: 2026-12-27 11:29:32 UTC -->
+<!-- Last updated: 2026-12-28 13:46:44 UTC -->
